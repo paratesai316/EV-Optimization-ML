@@ -53,6 +53,7 @@ The physics engine uses the real UDDS and HWFET speed traces bundled with NREL's
 
 ### Run order
 
+First place all python files in the root folder. Then run the steps below in order. Each step produces output files that are used by later steps.
 Run everything from one folder containing all the `.py` files. File names must be exactly as below (no leading numbers), because the scripts import each other.
 
 ```bash
